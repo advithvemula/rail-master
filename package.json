@@ -1,0 +1,1 @@
+{"name":"rail-master","version":"1.0.0","description":"Rail Master Simulator browser game","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
